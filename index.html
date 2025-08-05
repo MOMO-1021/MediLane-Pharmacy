@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A Platform where you can get the latest medicines at a low cost from Mediland Pharmacy with Delivery services available! "
+    />
+    <title>Medilane Pharmacy - Your Health Partner</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script> <!-- defer keyword needed -->
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__container">
+        <div class="header__logo">
+          <i class="fas fa-clinic-medical header__icon"></i>
+          <h1 class="header__h1">Medi<span class="header__highlight">Lane</span></h1>
+        </div>
+        <nav class="header__nav">
+          <ul class="header__menu">
+            <li class="header__list">Home</li>
+            <li class="header__list">Products</li>
+            <li class="header__list">Services</li>
+            <li class="header__list">About</li>
+            <li class="header__list">Contacts</li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <div class="header__searchBox">
+            <i class="fas fa-search header__search"></i>
+            <input
+              type="text"
+              placeholder="Search medicines..."
+              class="header__input"
+            />
+          </div>
+          <a href="#" class="header__cart">
+            <i class="fas fa-shopping-cart header__cartIcon"></i>
+            <span class="header__cartCount">3</span>
+          </a>
+          <div class="header__mobileToggle" id="mobile-toggle">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__shapes">
+        <div class="hero__shape hero__shape--1"></div>
+        <div class="hero__shape hero__shape--2"></div>
+      </div>
+      <div class="container hero__container">
+        <div class="hero__text">
+          <h2 class="hero__h2">Your Health is Our <br/><span class="hero__span">Top Priority</span></h2>
+          <p class="hero__p">
+            Medilane Pharmacy provides quality healthcare products and services
+            with care and professionalism. Trust us for all your medical needs.
+          </p>
+          <div class="hero__buttons">
+            <a href="#products" class="hero__btn">Shop Now</a>
+            <a href="#services" class="hero__btn hero__btn--outline"
+              >Our Services</a
+            >
+          </div>
+        </div>
+        <div class="hero__image">
+          <img
+            src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+            alt="Pharmacy Products"
+            class="hero__img"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- Features Section -->
+    <section class="features section">
+      <div class="container features__container">
+        <div class="features__header">
+          <h2 class="features__h2">Why Choose Us</h2>
+          <p class="features__p">
+            We provide exceptional service and care for all our customers
+          </p>
+        </div>
+        <div class="features__grid">
+          <div class="features__card">
+            <div class="features__icon">
+              <i class="fas fa-pills features__pills"></i>
+            </div>
+            <h3 class="features__h3">Wide Range of Medicines</h3>
+            <p class="features__p">
+              We stock a comprehensive range of prescription and
+              over-the-counter medications
+            </p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">
+              <i class="fas fa-user-md features__userMd"></i>
+            </div>
+            <h3 class="features__h3">Expert Pharmacists</h3>
+            <p class="features__p">
+              Our Qualified Pharmacists are always ready to provide Professional
+              advice
+            </p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">
+              <i class="fas fa-truck features__truck"></i>
+            </div>
+            <h3 class="features__h3">Free Home Delivery</h3>
+            <p class="features__p">
+              Enjoy free delivery on orders above R500 within a 17 km radius
+            </p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">
+              <i class="fas fa-clock features__clock"></i>
+            </div>
+            <h3 class="features__h3">24/7 Availability</h3>
+            <p class="features__p">
+              Our Online store is always open for your convenience
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Products Section -->
+    <section class="products section" id="products">
+      <div class="container products__container">
+        <div class="products__header">
+          <h2 class="products__h2">Featured Products</h2>
+          <div class="products__categories">
+            <button class="products__btn active">All</button>
+            <button class="products__btn">Prescription</button>
+            <button class="products__btn">OTC Medicines</button>
+            <button class="products__btn">Vitamins</button>
+            <button class="products__btn">Personal Care</button>
+            <button class="products__btn">Medical Supplies</button>
+          </div>
+        </div>
+        <div class="products__grid">
+          <div class="products__card">
+            <div class="products__image">
+              <img
+                src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+                alt="Medicine"
+                class="products__img"
+              />
+              <div class="products__tag">New</div>
+            </div>
+            <div class="products__info">
+              <div class="products__category">Prescriptions</div>
+              <div class="products__name">Lisinopril 10mg Tablets</div>
+              <div class="products__price">
+                <div class="products__currPrice">₹2158.82</div>
+                <div class="products__oriPrice">₹2590.76</div>
+              </div>
+              <div class="products__actions">
+                <button class="products__addCart">Add to Cart</button>
+                <div class="products__wishlist">
+                  <i class="far fa-heart products__heart"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="products__card">
+            <div class="products__image">
+              <img
+                src="https://images.unsplash.com/photo-1599458252573-56ae36120de1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+                alt="Medicine"
+                class="products__img"
+              />
+              <div class="products__tag">Sale</div>
+            </div>
+            <div class="products__info">
+              <div class="products__category">Vitamins</div>
+              <div class="products__name">Vitamin D3 2000IU</div>
+              <div class="products__price">
+                <div class="products__currPrice">₹1122.17</div>
+                <div class="products__oriPrice">₹1381.33</div>
+              </div>
+              <div class="products__actions">
+                <button class="products__addCart">Add to Cart</button>
+                <div class="products__wishlist">
+                  <i class="far fa-heart products__heart"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="products__card">
+            <div class="products__image">
+              <img
+                src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+                alt="Medicine"
+                class="products__img"
+              />
+            </div>
+            <div class="products__info">
+              <div class="products__category">Personal Care</div>
+              <div class="products__name">Hand Sanitizer 500ml</div>
+              <div class="products__price">
+                <div class="products__currPrice">₹733.43</div>
+              </div>
+              <div class="products__actions">
+                <button class="products__addCart">Add to Cart</button>
+                <div class="products__wishlist">
+                  <i class="far fa-heart products__heart"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="products__card">
+            <div class="products__image">
+              <img
+                src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+                alt="Medicine"
+                class="products__img"
+              />
+            </div>
+            <div class="products__info">
+              <div class="products__category">Medical Supplies</div>
+              <div class="products__name">Blood Pressure Monitor</div>
+              <div class="products__price">
+                <div class="products__currPrice">₹3454.63</div>
+                <div class="products__oriPrice">₹4318.50</div>
+              </div>
+              <div class="products__actions">
+                <button class="products__addCart">Add to Cart</button>
+                <div class="products__wishlist">
+                  <i class="far fa-heart products__heart"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Services Section -->
+    <section class="services section" id="services">
+      <div class="container services__container">
+        <div class="services__header">
+          <h2 class="services__h2">Our Services</h2>
+          <p class="services__p">
+            We offer a wide range of pharmaceutical services to meet your
+            healthcare needs
+          </p>
+        </div>
+        <div class="services__container2">
+          <div class="services__card">
+            <div class="services__icon">
+              <i class="fas fa-prescription services__prescription"></i>
+            </div>
+            <div class="services__content">
+              <h3 class="services__h3">Prescription Services</h3>
+              <p class="services__p2">
+                Fast and accurate prescription filling with expert advice from
+                our pharmacists
+              </p>
+            </div>
+          </div>
+          <div class="services__card">
+            <div class="services__icon">
+              <i class="fas fa-syringe services__syringe"></i>
+            </div>
+            <div class="services__content">
+              <h3 class="services__h3">Immunizations</h3>
+              <p class="services__p2">
+                Get your flu shots and other vaccinations from our certified
+                professionals
+              </p>
+            </div>
+          </div>
+          <div class="services__card">
+            <div class="services__icon">
+              <i class="fas fa-heartbeat services__heartbeat"></i>
+            </div>
+            <div class="services__content">
+              <h3 class="services__h3">Health Screenings</h3>
+              <p class="services__p2">
+                Blood pressure, cholestorel, and diabetes screenings available
+              </p>
+            </div>
+          </div>
+          <div class="services__card">
+            <div class="services__icon">
+              <i class="fas fa-comments services__comments"></i>
+            </div>
+            <div class="services__content">
+              <h3 class="services__h3">Consultation</h3>
+              <p class="services__p2">
+                Private consultations with our pharmacists for medications
+                reviews
+              </p>
+            </div>
+          </div>
+          <div class="services__card">
+            <div class="services__icon">
+              <i class="fas fa-pills services__pills"></i>
+            </div>
+            <div class="services__content">
+              <h3 class="services__h3">Medication Management</h3>
+              <p class="services__p2">
+                Personalized medication management services for complex
+                regimens.
+              </p>
+            </div>
+          </div>
+          <div class="services__card">
+            <div class="services__icon">
+              <i class="fas fa-home services__home"></i>
+            </div>
+            <div class="services__content">
+              <h3 class="services__h3">Home Delivery</h3>
+              <p class="services__p2">
+                Convenient home delivery service for your medications and health
+                products
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+      <div class="container testimonials__container">
+        <div class="testimonials__header">
+          <h2 class="testimonials__h2">What our Customers say</h2>
+          <p class="testimonials__p">
+            Hear from people who trust us with their healthcare needs
+          </p>
+        </div>
+        <div class="testimonials__container2 slider">
+          <div class="testimonials__card slide slide--1">
+            <blockquote class="testimonials__text">
+              The staff at MediLane Pharmacy is incredibly knowledgable and
+              helpful. They took the time to explain my medication and even
+              helped me find a more affordable alternative.
+            </blockquote>
+            <div class="testimonials__author">
+              <div class="testimonials__authorImg">
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80"
+                  alt="Customer" class="testimonials__image"
+                />
+              </div>
+              <div class="testimonials__authorInfo">
+                <h4 class="testimonials__h4">Sarah Johnshon</h4>
+                <p class="testimonials__p">Regular Customer</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonials__card slide slide--2">
+            <div class="testimonials__text">
+              The staff at MediLane Pharmacy is incredibly knowledgable and
+              helpful. They took the time to explain my medication and even
+              helped me find a more affordable alternative.
+            </div>
+            <div class="testimonials__author">
+              <div class="testimonials__authorImg">
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80"
+                  alt="Customer" class="testimonials__image"
+                />
+              </div>
+              <div class="testimonials__authorInfo">
+                <h4 class="testimonials__h4">Ekuabour Riamei</h4>
+                <p class="testimonials__p">Regular Customer</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonials__card slide slide--3">
+            <div class="testimonials__text">
+              The staff at MediLane Pharmacy is incredibly knowledgable and
+              helpful. They took the time to explain my medication and even
+              helped me find a more affordable alternative.
+            </div>
+            <div class="testimonials__author">
+              <div class="testimonials__authorImg">
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80"
+                  alt="Customer" class="testimonials__image"
+                />
+              </div>
+              <div class="testimonials__authorInfo">
+                <h4 class="testimonials__h4">Sugawara Kawazaki</h4>
+                <p class="testimonials__p">Regular Customer</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonials__nav dots">
+            <!-- <div class="testimonials__dot active"></div>
+            <div class="testimonials__dot"></div>
+            <div class="testimonials__dot"></div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container contact__container">
+        <div class="contact__header">
+          <h2 class="New">Contact Us</h2>
+          <p class="contact__p">
+            We're here to answer any questions you may have
+          </p>
+        </div>
+        <div class="contact__container2">
+          <div class="contact__info">
+            <div class="contact__item">
+              <div class="contact__icon">
+                <i class="fas fa-map-marker-alt contact__marker"></i>
+              </div>
+              <div class="contact__details">
+                <h3 class="contact__h3">Our location</h3>
+                <p class="contact__p">
+                  Porompat, Opposite JNIMS Hospital, BABINA Road, I/E.
+                </p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon">
+                <i class="fas fa-phone-alt contact__phone"></i>
+              </div>
+              <div class="contact__details">
+                <h3 class="contact__h3">Phone Number</h3>
+                <p class="contact__p">(+91-9724928319)</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon">
+                <i class="fas fa-envelope contact__envelope"></i>
+              </div>
+              <div class="contact__details">
+                <h3 class="contact__h3">Email Address</h3>
+                <p class="contact__p">info@medilanepharmacy.com</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon">
+                <i class="fas fa-clock contact__clock"></i>
+              </div>
+              <div class="contact__details">
+                <h3 class="contact__h3">Opening Hours</h3>
+                <p class="contact__p">
+                  Monday-Friday: 8am-10pm<br />Saturday-Sunday: 9am-7pm
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="contact__form">
+            <h2 class="contact__h2New">Send us a Message</h2>
+            <form id="contact__form">
+              <div class="contact__groug">
+                <label class="contact__label" for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Your Name"
+                  required
+                  class="contact__control"
+                />
+              </div>
+              <div class="contact__groug">
+                <label class="contact__label" for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Your @email.com"
+                  required
+                  class="contact__control"
+                />
+              </div>
+              <div class="contact__groug">
+                <label class="contact__label" for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  placeholder="(+91)8824692012"
+                  required
+                  class="contact__control"
+                />
+              </div>
+              <div class="contact__groug">
+                <label class="contact__label" for="message">Message</label>
+                <textarea
+                  id="message"
+                  placeholder="Your Message here..."
+                  required
+                  class="contact__control"
+                ></textarea>
+              </div>
+              <button class="contact__btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer section">
+      <div class="container footer__container">
+        <div class="footer__col">
+          <div class="footer__logo">
+            <i class="fas fa-clinic-medical footer__medical"></i>
+            <h3 class="footer__h3 footer__h3--highlight">Medi<span class="footer__span">Lane</span></h3>
+          </div>
+          <p class="footer__p">
+            Your trusted partner in health and wellness. Providing quality
+            pharmaceutical care since 2017
+          </p>
+          <div class="footer__social">
+            <a href="#"><i class="fab fa-facebook footer__fb"></i></a>
+            <a href="#"><i class="fab fa-twitter footer__twt"></i></a>
+            <a href="#"><i class="fab fa-instagram footer__insta"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in footer__Link"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__h3">Quick Links</h3>
+          <li class="footer__li"><a class="footer__link" href="#home">Home</a></li>
+          <li class="footer__li"><a class="footer__link" href="#products">Products</a></li>
+          <li class="footer__li"><a class="footer__link" href="#services">Services</a></li>
+          <li class="footer__li"><a class="footer__link" href="#about">About Us</a></li>
+          <li class="footer__li"><a class="footer__link" href="#contact">Contact Us</a></li>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__h3">Our Services</h3>
+          <li class="footer__li"><a class="footer__link" href="#">Prescription Services</a></li>
+          <li class="footer__li"><a class="footer__link" href="#">Immunizations</a></li>
+          <li class="footer__li"><a class="footer__link" href="#">Health Screenings</a></li>
+          <li class="footer__li"><a class="footer__link" href="#">Medication Management</a></li>
+          <li class="footer__li"><a class="footer__link" href="#">Home Delivery</a></li>
+        </div>
+        <div class="footer__col newsletter">
+          <h3 class="footer__h3">Newsletter</h3>
+          <p class="footer__pNew">
+            Subscribe to our newsletter for health tips and exclusive offers.
+          </p>
+          <form class="footer__form">
+            <input
+              type="email"
+              placeholder="Your Email"
+              required
+              class="footer__input"
+            />
+            <button type="submit" class="footer__btn">
+              <i class="fas fa-paper-plane footer__plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <div class="footer__container2">
+            <p class="footer__p2">&copy; 2025 MediLane Pharmacy. All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
